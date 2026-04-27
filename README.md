@@ -88,7 +88,7 @@ Atualmente estou estudando e desenvolvendo projetos relacionados a:
 
 - GitHub: https://github.com/charlesvieiradaconceicao
 - Instagram: https://instagram.com/charlestrafego
-- E-mail: charlesvieiradaconceicao@gmail.com
+- E-mail: charlesdaconceicao@gmail.com
 
 ## Frase que me guia
 
